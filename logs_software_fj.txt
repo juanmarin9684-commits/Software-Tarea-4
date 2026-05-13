@@ -1,0 +1,264 @@
+[2026-05-12 21:28:44] Cliente creado correctamente: Ana Torres
+[2026-05-12 21:28:44] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:28:44] Cliente creado correctamente: Carlos Ríos
+[2026-05-12 21:28:44] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:28:44] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:28:44] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:28:44] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:28:44] Reserva creada: ID 1001, cliente Ana Torres, servicio Sala Empresarial
+[2026-05-12 21:28:44] Operación exitosa: Crear reserva válida
+[2026-05-12 21:28:44] Reserva creada: ID 1002, cliente Carlos Ríos, servicio Asesoría en Software
+[2026-05-12 21:28:44] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:28:44] Reserva confirmada: ID 1001
+[2026-05-12 21:28:44] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:28:44] Reserva cancelada: ID 1002
+[2026-05-12 21:28:44] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:28:44] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:28:44] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:28:44] Cliente creado correctamente: Ana Torres
+[2026-05-12 21:28:44] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:28:44] Cliente creado correctamente: Carlos Ríos
+[2026-05-12 21:28:44] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:28:44] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:28:44] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:28:44] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:28:44] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:28:44] Reserva creada: ID 1001, cliente Ana Torres, servicio Sala Empresarial
+[2026-05-12 21:28:44] Operación exitosa: Crear reserva válida
+[2026-05-12 21:28:44] Reserva creada: ID 1002, cliente Carlos Ríos, servicio Asesoría en Software
+[2026-05-12 21:28:44] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:28:44] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:28:44] Reserva confirmada: ID 1001
+[2026-05-12 21:28:44] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:28:44] Reserva cancelada: ID 1002
+[2026-05-12 21:28:44] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:28:44] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:28:44] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:28:55] Cliente creado correctamente: Ana Torres
+[2026-05-12 21:28:55] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:28:55] Cliente creado correctamente: Carlos Ríos
+[2026-05-12 21:28:55] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:28:55] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:28:55] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:28:55] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:28:55] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:28:55] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:28:55] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:28:55] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:28:55] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:28:55] Reserva creada: ID 1001, cliente Ana Torres, servicio Sala Empresarial
+[2026-05-12 21:28:55] Operación exitosa: Crear reserva válida
+[2026-05-12 21:28:55] Reserva creada: ID 1002, cliente Carlos Ríos, servicio Asesoría en Software
+[2026-05-12 21:28:55] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:28:55] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:28:55] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:28:55] Reserva confirmada: ID 1001
+[2026-05-12 21:28:55] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:28:55] Reserva cancelada: ID 1002
+[2026-05-12 21:28:55] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:28:55] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:28:55] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:30:01] Cliente creado correctamente: Ana Torres
+[2026-05-12 21:30:01] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:30:01] Cliente creado correctamente: Carlos Ríos
+[2026-05-12 21:30:01] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:30:01] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:30:01] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:30:01] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:30:01] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:30:01] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:30:01] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:30:01] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:30:01] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:30:01] Reserva creada: ID 1001, cliente Ana Torres, servicio Sala Empresarial
+[2026-05-12 21:30:01] Operación exitosa: Crear reserva válida
+[2026-05-12 21:30:01] Reserva creada: ID 1002, cliente Carlos Ríos, servicio Asesoría en Software
+[2026-05-12 21:30:01] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:30:01] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:30:01] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:30:01] Reserva confirmada: ID 1001
+[2026-05-12 21:30:01] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:30:01] Reserva cancelada: ID 1002
+[2026-05-12 21:30:01] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:30:01] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:30:01] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:30:23] Cliente creado correctamente: Ana Torres
+[2026-05-12 21:30:23] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:30:23] Cliente creado correctamente: Carlos Ríos
+[2026-05-12 21:30:23] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:30:23] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:30:23] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:30:23] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:30:23] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:30:23] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:30:23] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:30:23] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:30:23] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:30:23] Reserva creada: ID 1001, cliente Ana Torres, servicio Sala Empresarial
+[2026-05-12 21:30:23] Operación exitosa: Crear reserva válida
+[2026-05-12 21:30:23] Reserva creada: ID 1002, cliente Carlos Ríos, servicio Asesoría en Software
+[2026-05-12 21:30:23] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:30:23] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:30:23] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:30:23] Reserva confirmada: ID 1001
+[2026-05-12 21:30:23] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:30:23] Reserva cancelada: ID 1002
+[2026-05-12 21:30:23] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:30:23] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:30:23] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:32:24] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:32:24] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:32:24] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:32:24] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:32:24] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:32:24] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:32:24] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:32:24] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:32:24] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:32:24] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:32:24] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:32:24] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:32:24] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:32:24] Operación exitosa: Crear reserva válida
+[2026-05-12 21:32:24] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:32:24] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:32:24] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:32:24] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:32:24] Reserva confirmada: ID 1001
+[2026-05-12 21:32:24] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:32:24] Reserva cancelada: ID 1002
+[2026-05-12 21:32:24] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:32:24] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:32:24] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:32:58] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:32:58] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:32:58] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:32:58] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:32:58] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:32:58] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:32:58] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:32:58] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:32:58] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:32:58] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:32:58] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:32:58] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:32:58] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:32:58] Operación exitosa: Crear reserva válida
+[2026-05-12 21:32:58] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:32:58] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:32:58] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:32:58] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:32:58] Reserva confirmada: ID 1001
+[2026-05-12 21:32:58] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:32:58] Reserva cancelada: ID 1002
+[2026-05-12 21:32:58] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:32:58] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:32:58] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:40:24] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:40:24] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:40:24] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:40:24] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:40:24] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:40:24] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:40:24] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:40:24] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:40:24] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:40:24] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:40:24] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:40:24] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:40:24] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:40:24] Operación exitosa: Crear reserva válida
+[2026-05-12 21:40:24] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:40:24] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:40:24] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:40:24] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:40:24] Reserva confirmada: ID 1001
+[2026-05-12 21:40:24] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:40:24] Reserva cancelada: ID 1002
+[2026-05-12 21:40:24] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:40:24] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:40:24] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:42:20] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:42:20] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:42:20] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:42:20] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:42:20] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:42:20] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:42:20] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:42:20] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:42:20] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:42:20] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:42:20] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:42:20] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:42:20] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:42:20] Operación exitosa: Crear reserva válida
+[2026-05-12 21:42:20] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:42:20] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:42:20] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:42:20] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:42:20] Reserva confirmada: ID 1001
+[2026-05-12 21:42:20] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:42:20] Reserva cancelada: ID 1002
+[2026-05-12 21:42:20] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:42:20] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:42:20] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:56:15] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:56:15] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:56:15] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:56:15] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:56:15] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:56:15] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:56:15] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:56:15] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:56:15] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:56:15] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:56:15] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:56:15] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:56:15] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:56:15] Operación exitosa: Crear reserva válida
+[2026-05-12 21:56:15] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:56:15] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:56:15] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:56:15] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:56:15] Reserva confirmada: ID 1001
+[2026-05-12 21:56:15] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:56:15] Reserva cancelada: ID 1002
+[2026-05-12 21:56:15] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:56:15] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:56:15] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
+[2026-05-12 21:59:26] Cliente creado correctamente: Juan Estevan m
+[2026-05-12 21:59:26] Operación exitosa: Crear cliente válido 1
+[2026-05-12 21:59:26] Cliente creado correctamente: Vanesa Argumedo
+[2026-05-12 21:59:26] Operación exitosa: Crear cliente válido 2
+[2026-05-12 21:59:26] Error controlado en 'Intentar crear cliente con correo inválido': El correo electrónico no tiene un formato válido.
+[2026-05-12 21:59:26] Servicio de sala creado: Sala Empresarial
+[2026-05-12 21:59:26] Operación exitosa: Crear servicio de reserva de sala
+[2026-05-12 21:59:26] Servicio de alquiler creado: Alquiler Video Beam
+[2026-05-12 21:59:26] Operación exitosa: Crear servicio de alquiler de equipo
+[2026-05-12 21:59:26] Servicio de asesoría creado: Asesoría en Software
+[2026-05-12 21:59:26] Operación exitosa: Crear servicio de asesoría especializada
+[2026-05-12 21:59:26] Error controlado en 'Intentar crear servicio con tarifa negativa': El campo 'tarifa base' debe ser un número positivo.
+[2026-05-12 21:59:26] Reserva creada: ID 1001, cliente Juan Estevan m, servicio Sala Empresarial
+[2026-05-12 21:59:26] Operación exitosa: Crear reserva válida
+[2026-05-12 21:59:26] Reserva creada: ID 1002, cliente Vanesa Argumedo, servicio Asesoría en Software
+[2026-05-12 21:59:26] Operación exitosa: Crear reserva válida con servicio de asesoría
+[2026-05-12 21:59:26] Error controlado en 'Intentar crear reserva con cliente inexistente': No existe un cliente con ID 99.
+[2026-05-12 21:59:26] Error controlado en 'Intentar crear reserva con duración inválida': El campo 'duración de la reserva' debe ser un número positivo.
+[2026-05-12 21:59:26] Reserva confirmada: ID 1001
+[2026-05-12 21:59:26] Operación exitosa: Confirmar reserva existente
+[2026-05-12 21:59:26] Reserva cancelada: ID 1002
+[2026-05-12 21:59:26] Operación exitosa: Cancelar reserva existente
+[2026-05-12 21:59:26] Error controlado en 'Intentar confirmar reserva cancelada': No se puede confirmar una reserva cancelada.
+[2026-05-12 21:59:26] Error controlado en 'Intentar cancelar reserva inexistente': No existe una reserva con ID 9999.
